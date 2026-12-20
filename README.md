@@ -1,24 +1,25 @@
-
-# My First GitHub Project 👋
+# Hi, I'm Momna Younas 👋
 
 ## About Me
-Hello! My name is Momina.
-
-I am a Bioinformatics student and currently learning programming.
+- 🎓 Student / Learner (BIOINFORMATICS)
+- 💻 Learning Python and software development
+- 🌱 Currently working on: Inventory & Warehouse Management System,CRISPR-Assist – Guide RNA Design and Off-Target Prediction System
+- 📚 Exploring: GitHub, databases, and GUI applications
+- 🎯 Goal: to become a skilled software developer
 
 ## Skills
-- Python
-- C++
-- R
-- Git and GitHub
+python 
+c++
+java 
+R
+mySQL 
 
-## My Goals
-- Learn GitHub
-- Upload my university projects
-- Improve my programming skills
-- Build interesting projects
+## My Projects
+- [Inventory & Warehouse Management System](https://github.com/MomnaYounas1/YOUR-REPO-NAME) - Manage products, stock, and warehouse operations
 
-## Contact
-Email: your-email@gmail.com
+ ## Connect With Me
+- 📧 Email: mominamughal630@gmail.com
 
-Thank you for visiting my profile! ❤️
+
+---
+⭐ Thanks for visiting my profile!
